@@ -1,0 +1,91 @@
+body {
+    margin: 0;
+    padding: 0;
+    background: linear-gradient(45deg, #ff9a9e, #fad0c4);
+    font-family: Arial, sans-serif;
+    text-align: center;
+}
+
+.scene {
+    display: none;
+    padding: 50px 20px;
+}
+
+.active {
+    display: block;
+}
+
+.cat-container {
+    margin-top: 50px;
+}
+
+.cake {
+    margin-top: 30px;
+}
+
+.cake-text {
+    font-size: 42px;
+    color: #ff4081;
+    font-weight: bold;
+    text-shadow: 3px 3px 6px rgba(0,0,0,0.3);
+    margin-bottom: 20px;
+}
+
+button {
+    background: #4CAF50;
+    color: white;
+    padding: 15px 40px;
+    border: none;
+    border-radius: 15px;
+    cursor: pointer;
+    font-size: 22px;
+    margin-top: 20px;
+}
+
+button:hover {
+    background: #45a049;
+    transform: scale(1.05);
+}
+
+.cinema-container {
+    margin-top: 30px;
+}
+
+.screen {
+    background: #000;
+    color: white;
+    padding: 50px;
+    margin: 20px auto;
+    width: 80%;
+    border-radius: 10px;
+}
+
+.game-container {
+    margin-top: 30px;
+}
+
+.crossbow {
+    font-size: 60px;
+    margin-bottom: 30px;
+}
+
+.gifts {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.gift {
+    font-size: 50px;
+    cursor: pointer;
+    transition: transform 0.3s;
+}
+
+.gift:hover {
+    transform: scale(1.2);
+}
+
+.gift.opened {
+    transform: scale(1.5);
+}
