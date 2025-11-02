@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Happy Birthday Dua Pagal!</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <!-- Scene 1: Cake with Cat -->
+        <div id="scene1" class="scene active">
+            <h1>🎉 Happy Birthday Dua Pagal! 🎉</h1>
+            <div class="cat-container">
+                <div class="cake">
+                    <div class="cake-text">Dua Pagal</div>
+                    <button onclick="nextScene()">Cut Cake!</button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Scene 2: Cinema Hall -->
+        <div id="scene2" class="scene">
+            <h2>🎬 Cinema Time!</h2>
+            <div class="cinema-container">
+                <div class="screen">Video will play here</div>
+                <button onclick="nextScene()">Next Scene</button>
+            </div>
+        </div>
+
+        <!-- Scene 3: Crossbow Game -->
+        <div id="scene3" class="scene">
+            <h2>🎯 Shoot the Gifts!</h2>
+            <div class="game-container">
+                <div class="crossbow">🏹</div>
+                <div class="gifts">
+                    <div class="gift" onclick="openGift(this)">🎁</div>
+                    <div class="gift" onclick="openGift(this)">🎁</div>
+                    <div class="gift" onclick="openGift(this)">🎁</div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
